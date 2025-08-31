@@ -1,0 +1,27 @@
+{
+  "XIAOMI": [
+    "com.xiaomi.mipicks",
+    "com.xiaomi.market",
+    "com.xiaomi.huanji",
+    "com.xiaomi.scanner",
+    "com.xiaomi.joyose"
+  ],
+  "TCL": [
+    "com.tcl.appstore",
+    "com.tcl.gallery",
+    "com.tcl.mediaplayer",
+    "com.tcl.music"
+  ],
+  "HISENSE": [
+    "com.hisense.vod",
+    "com.hisense.live",
+    "com.hisense.gallery",
+    "com.hisense.guide"
+  ],
+  "OTHER": [
+    "com.amazon.avod.thirdpartyclient",
+    "com.netflix.mediaclient",
+    "com.spotify.music",
+    "com.google.android.apps.nbu.files"
+  ]
+}
